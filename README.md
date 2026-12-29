@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # erdos-198-sidon-ap-lean
 
 Standalone zero-import Lean 4.37.1 formalization of an explicit minimal-`lcm` lacunary Sidon set that hits every infinite arithmetic progression infinitely often (Erdos Problem #198).
